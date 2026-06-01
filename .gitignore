@@ -1,0 +1,21 @@
+# API Keys
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Generated media - too large for git
+*.mp4
+*.wav
+*.webm
+*.m4a
+*.wav
+
+# OS
+.DS_Store
+Thumbs.db
